@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.7 (2026-12-07)
+
+## What's Changed
+* fix(deps): update module github.com/pierrec/lz4/v4 to v4.1.35 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/79
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/81
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.6...v0.3.7
+
 ## 0.3.6 (2026-12-04)
 
 ## What's Changed
