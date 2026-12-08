@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.8 (2026-12-08)
+
+## What's Changed
+* fix(deps): update go toolchain to v1.27.5 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/82
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.7...v0.3.8
+
 ## 0.3.7 (2026-12-07)
 
 ## What's Changed
