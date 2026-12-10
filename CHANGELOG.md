@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.9 (2026-12-10)
+
+## What's Changed
+* fix(deps): update module golang.org/x/sys to v0.51.0 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/84
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.8...v0.3.9
+
 ## 0.3.8 (2026-12-08)
 
 ## What's Changed
