@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.10 (2026-12-11)
+
+## What's Changed
+* fix(deps): update golang:1.27.5-bookworm docker digest to d428728 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/86
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.9...v0.3.10
+
 ## 0.3.9 (2026-12-10)
 
 ## What's Changed
