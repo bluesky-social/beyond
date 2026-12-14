@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.11 (2026-12-14)
+
+## What's Changed
+* chore(deps): update dependency go to v1.27.5 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/88
+* fix(deps): update postgres:17-alpine docker digest to 69bacad by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/89
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.10...v0.3.11
+
 ## 0.3.10 (2026-12-11)
 
 ## What's Changed
