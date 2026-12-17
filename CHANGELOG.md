@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.13 (2026-12-17)
+
+## What's Changed
+* fix(deps): update module github.com/urfave/cli/v3 to v3.15.2 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/93
+* fix(deps): update module github.com/klauspost/compress to v1.21.0 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/95
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.12...v0.3.13
+
 ## 0.3.12 (2026-12-15)
 
 ## What's Changed
