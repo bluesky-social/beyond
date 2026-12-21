@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.14 (2026-12-21)
+
+## What's Changed
+* fix(deps): update postgres:17-alpine docker digest to 84962f8 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/96
+* fix(deps): update module github.com/urfave/cli/v3 to v3.16.0 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/98
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.13...v0.3.14
+
 ## 0.3.13 (2026-12-17)
 
 ## What's Changed
