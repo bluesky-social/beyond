@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.15 (2026-12-22)
+
+## What's Changed
+* fix(deps): update module github.com/clickhouse/clickhouse-go/v2 to v2.53.0 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/99
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.14...v0.3.15
+
 ## 0.3.14 (2026-12-21)
 
 ## What's Changed
