@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.17 (2026-12-23)
+
+## What's Changed
+* fix(deps): update module github.com/pierrec/lz4/v4 to v4.2.0 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/103
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.16...v0.3.17
+
 ## 0.3.16 (2026-12-22)
 
 ## What's Changed
