@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.18 (2026-12-24)
+
+## What's Changed
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/105
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.17...v0.3.18
+
 ## 0.3.17 (2026-12-23)
 
 ## What's Changed
