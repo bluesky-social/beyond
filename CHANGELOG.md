@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.19 (2026-12-28)
+
+## What's Changed
+* fix(deps): update module github.com/urfave/cli/v3 to v3.16.2 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/107
+* fix(deps): update module github.com/pandatix/go-abnf to v0.6.0 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/109
+* fix(deps): update module github.com/prometheus/common to v0.75.0 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/110
+* fix(deps): update module github.com/urfave/cli/v3 to v3.16.3 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/111
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.18...v0.3.19
+
 ## 0.3.18 (2026-12-24)
 
 ## What's Changed
