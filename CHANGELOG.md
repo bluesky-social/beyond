@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.21 (2026-12-31)
+
+## What's Changed
+* fix(deps): update module github.com/urfave/cli/v3 to v3.17.1 by @renovate[bot] in https://github.com/bluesky-social/beyond/pull/114
+
+
+**Full Changelog**: https://github.com/bluesky-social/beyond/compare/v0.3.20...v0.3.21
+
 ## 0.3.20 (2026-12-30)
 
 ## What's Changed
