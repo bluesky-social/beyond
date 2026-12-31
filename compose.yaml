@@ -19,7 +19,7 @@ services:
       retries: 10
 
   clickhouse:
-    image: clickhouse/clickhouse-server:25.12-alpine@sha256:7d93fb39bb2bfc8509bd621241db974e41041ac0ae626a5b06e172431fc709f7
+    image: clickhouse/clickhouse-server:26.9-alpine@sha256:c1bc487ef2fbadd014ab3e35457538aafc2816522c1b8a501c2a8fc41e34d588
     environment:
       CLICKHOUSE_DB: beyond
       CLICKHOUSE_USER: beyond
